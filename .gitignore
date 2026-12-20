@@ -1,0 +1,15 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Secrets, keys, and environment files (never commit)
+*.pem
+*.ppk
+*.key
+.env
+.env.*
+*credentials*
+
+# Logs and temporary files
+*.log
+*.tmp
